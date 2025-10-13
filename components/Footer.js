@@ -1,7 +1,14 @@
+
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { NAV_LINKS } from '../constants';
+
+const NAV_LINKS = [
+  { name: 'Home', path: '/' },
+  { name: 'Collections', path: '/collections' },
+  { name: 'About', path: '/about' },
+  { name: 'Contact', path: '/contact' },
+];
 
 const SocialIcon = ({ href, children }) => (
   _jsx("a", {

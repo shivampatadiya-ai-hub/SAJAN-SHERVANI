@@ -1,7 +1,13 @@
 
 import React, { useState } from 'react';
 import { NavLink } from 'react-router-dom';
-import { NAV_LINKS } from '../constants';
+
+const NAV_LINKS = [
+  { name: 'Home', path: '/' },
+  { name: 'Collections', path: '/collections' },
+  { name: 'About', path: '/about' },
+  { name: 'Contact', path: '/contact' },
+];
 
 const Header: React.FC = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);

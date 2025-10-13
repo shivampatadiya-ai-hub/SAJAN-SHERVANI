@@ -1,6 +1,31 @@
+
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import React, { useState, useEffect, useRef } from 'react';
-import { CHATBOT_QA, CHATBOT_WELCOME_MESSAGE } from '../constants';
+
+const CHATBOT_WELCOME_MESSAGE = "Hello there! I'm the SAJAN AI Assistant, your personal guide to our collections. I can help with questions about our products, services, or how to get in touch. Please select an option below to get started.";
+
+const CHATBOT_QA = [
+  {
+    question: "What kind of products do you offer?",
+    answer: "We offer a premium collection of ethnic menswear, including Sherwani, Indo Western, Koti Kurta, Jodhpuri, and Blazers. You can explore them all on our Collections page!"
+  },
+  {
+    question: "Do you offer custom tailoring?",
+    answer: "Yes, we do! We provide a bespoke custom tailoring service to ensure a perfect fit for your garment. It's one of our key features."
+  },
+  {
+    question: "What are your business hours?",
+    answer: "Our store is open from Monday to Saturday, 11:00 AM to 9:00 PM."
+  },
+  {
+    question: "Where is your store located?",
+    answer: "You can find us at: Sajan sherwani, Varachha Main Rd, Anjana Society, Adarsh Society, Ram Nagar, Hirabaugh, Surat, Gujarat 395006."
+  },
+  {
+    question: "How can I contact you?",
+    answer: "You can call or WhatsApp us at +91 78749 65120, or email us at akparmar7874@gmail.com. We'd love to hear from you!"
+  }
+];
 
 const Chatbot = () => {
   const [isOpen, setIsOpen] = useState(false);
