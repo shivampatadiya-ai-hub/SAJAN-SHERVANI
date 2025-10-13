@@ -1,8 +1,7 @@
-
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import React, { useState, useMemo } from 'react';
-import ProductCard from '../components/ProductCard';
-import Lightbox from '../components/Lightbox';
+import ProductCard from '../components/ProductCard.js';
+import Lightbox from '../components/Lightbox.js';
 
 const CATEGORIES = ['All', 'Sherwani', 'Indo Western', 'Koti Kurta', 'Jodhpuri', 'Blazer'];
 

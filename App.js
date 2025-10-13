@@ -2,16 +2,16 @@ import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import React, { Suspense, lazy } from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
 
-import Header from './components/Header';
-import Footer from './components/Footer';
-import FloatingWhatsApp from './components/FloatingWhatsApp';
-import ScrollToTop from './components/ScrollToTop';
-import Chatbot from './components/Chatbot';
+import Header from './components/Header.js';
+import Footer from './components/Footer.js';
+import FloatingWhatsApp from './components/FloatingWhatsApp.js';
+import ScrollToTop from './components/ScrollToTop.js';
+import Chatbot from './components/Chatbot.js';
 
-const Home = lazy(() => import('./pages/Home'));
-const Collections = lazy(() => import('./pages/Collections'));
-const About = lazy(() => import('./pages/About'));
-const Contact = lazy(() => import('./pages/Contact'));
+const Home = lazy(() => import('./pages/Home.js'));
+const Collections = lazy(() => import('./pages/Collections.js'));
+const About = lazy(() => import('./pages/About.js'));
+const Contact = lazy(() => import('./pages/Contact.js'));
 
 const LoadingFallback = () => (
     _jsx("div", {
